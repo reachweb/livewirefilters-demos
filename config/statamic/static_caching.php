@@ -107,7 +107,30 @@ return [
     ],
 
     'disallowed_query_strings' => [
-        //
+        'utm_source',
+        'utm_medium',
+        'utm_campaign',
+        'utm_term',
+        'utm_content',
+        'utm_id',
+        'gclid',
+        'gbraid',
+        'wbraid',
+        'gad_source',
+        'gad_campaignid',
+        'fbclid',
+        'msclkid',
+        'mc_cid',
+        'mc_eid',
+        '_ga',
+        '_gl',
+        'srsltid',
+        'sa',
+        'ved',
+        'igshid',
+        'ttclid',
+        'twclid',
+        'yclid',
     ],
 
     /*
